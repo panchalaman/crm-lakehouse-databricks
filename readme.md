@@ -1,3 +1,4 @@
+![Profile Views](https://komarev.com/ghpvc/?username=panchalaman&color=6c63ff&style=flat-square&label=Profile+Views)
 # 🏗️ CRM Sales Lakehouse in Azure Databricks
 
 Welcome to the **CRM Sales Lakehouse**! I built this project over 15 days to step away from basic tutorials and experience what it actually takes to engineer a production-ready data product from scratch. 
