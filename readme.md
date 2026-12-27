@@ -47,4 +47,4 @@ I highly recommend checking out the YAML definition of the Metric View in this n
 
 Building this solo pushed my limits, but it also made me realize how much faster I will grow when surrounded by a collaborative engineering team. My immediate next goal is to pass the **Databricks Certified Data Engineer Professional** exam. Beyond that, I want to dive deeper into advanced structured streaming patterns and enterprise-scale CI/CD.
 
-I am actively looking for a junior Data Engineering role where I can bring this hands-on builder mindset. If your team is hiring, let's connect on [LinkedIn](https://www.linkedin.com/in/panchalaman/)!
+I am actively looking for a junior Data Engineering role where I can bring this hands-on builder mindset. If your team is hiring, let's connect on [LinkedIn](https://www.linkedin.com/in/amanpanchal83/)!
